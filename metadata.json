@@ -1,0 +1,6 @@
+{
+  "name": "AI Hospital Management System",
+  "description": "An AI-powered hospital management system containing patient frontend services, appointments, an admin/doctor dashboard, and an intelligent medical clinical analyser for X-rays, MRIs, and CT scans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
